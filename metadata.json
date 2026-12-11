@@ -1,0 +1,6 @@
+{
+  "name": "شیرین‌سخن — Shirin Sokhan",
+  "description": "پلتفرم تخصصی آموزش تعاملی زبان و ادبیات فارسی دوره متوسطه اول (پایه هشتم)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

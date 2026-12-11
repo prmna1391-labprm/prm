@@ -1,0 +1,356 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>شیرین‌سخن — خوشامدگویی و ورود</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d1218a570aafef23===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'antique-gold': '#C59B27',
+        'antique-gold-soft': '#FFEFD2',
+        'emerald-tint': '#E8F4EB',
+        'light-primary': '#00543A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F6E4F',
+        'light-on-primary-container': '#99EDC6',
+        'light-secondary': '#775A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDF98',
+        'light-on-secondary-container': '#251A00',
+        'light-tertiary': '#79332F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDAD6',
+        'light-on-tertiary-container': '#3D0607',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1E1B16',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#DFD9D0',
+        'light-surface-bright': '#FFFDF9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3EA',
+        'light-surface-container': '#F4EDE4',
+        'light-surface-container-high': '#EEE7DE',
+        'light-surface-container-highest': '#E8E2D9',
+        'light-on-surface': '#1E1B16',
+        'light-surface-variant': '#DAE5DD',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7A73',
+        'light-outline-variant': '#BEC9C1',
+        'light-inverse-surface': '#33302A',
+        'light-inverse-on-surface': '#F6F0E7',
+        'light-inverse-primary': '#84D7B1',
+        'dark-primary': '#84D7B1',
+        'dark-on-primary': '#003826',
+        'dark-primary-container': '#0F6E4F',
+        'dark-on-primary-container': '#99EDC6',
+        'dark-secondary': '#EEC14B',
+        'dark-on-secondary': '#3E2E00',
+        'dark-secondary-container': '#5A4300',
+        'dark-on-secondary-container': '#FFDF98',
+        'dark-tertiary': '#FFB3AD',
+        'dark-on-tertiary': '#591B19',
+        'dark-tertiary-container': '#76312D',
+        'dark-on-tertiary-container': '#FFDAD6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130E',
+        'dark-on-background': '#E8E2D9',
+        'dark-surface': '#15130E',
+        'dark-surface-dim': '#15130E',
+        'dark-surface-bright': '#3C3933',
+        'dark-surface-container-lowest': '#100E09',
+        'dark-surface-container-low': '#1E1B16',
+        'dark-surface-container': '#221F1A',
+        'dark-surface-container-high': '#2C2A24',
+        'dark-surface-container-highest': '#37342F',
+        'dark-on-surface': '#E8E2D9',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BEC9C1',
+        'dark-outline': '#88938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E8E2D9',
+        'dark-inverse-on-surface': '#33302A',
+        'dark-inverse-primary': '#0A6C4D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-emerald-tint selection:text-light-primary">
+
+  <main class="min-h-screen w-full flex flex-col items-center justify-between px-page-margin md:px-gutter-xl py-section max-w-lg mx-auto gap-gutter-xl">
+
+    <!-- Top Brand Identity & App Icon -->
+    <header class="flex flex-col items-center text-center gap-gutter-md pt-gutter-lg w-full">
+      <div class="w-28 h-28 rounded-xl overflow-hidden shadow-sm border border-light-outline-variant bg-light-surface-container-low">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbTuLAPJ-QuwFsqUOclxvhGtKQ1UPUz3gU2_LwWBsb-wd7Sdl41ePS73oWNxzUNq2bNCR7D-ooT5xUiwcrvy6r5P5OdPgwlD19Pp7ldn7f4r8xSR4Z97Yxauh0aemX3TCLwV4FE-YZvj970G7bWx8M-OQxHeRoSZSsGs9YgEFzqR8RVh3Ctj-jOY9ehV9GARft6gborcnnus8k6usVra7wLESq5fx2Z8YJP1R2E9K2zg6gDbawHIGlBn-u" alt="لوگوی رسمی شیرین‌سخن: کتاب باز، قلم و حباب سخن" class="w-full h-full object-cover" data-stitch-original-src="30555f393b8c4c0f===../../images/shirin_sokhan_logo.jpg">
+      </div>
+
+      <div class="flex flex-col items-center gap-gutter-xs mt-gutter-xs">
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile md:text-display-lg text-light-primary">شیرین‌سخن</h1>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary tracking-wider">SHIRIN SOKHAN</span>
+        <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface mt-gutter-xs text-balance">
+          زبان فارسی را زندگی کن، نه فقط حفظ.
+        </p>
+      </div>
+    </header>
+
+    <!-- Value Pillars -->
+    <section aria-label="ویژگی‌های پلتفرم" class="w-full grid grid-cols-3 gap-gutter-sm">
+      <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-md flex flex-col items-center text-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">menu_book</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">درسنامه دقیق</span>
+      </div>
+      <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-md flex flex-col items-center text-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">auto_awesome</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">آرایه و واژه‌نامه</span>
+      </div>
+      <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-md flex flex-col items-center text-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">quiz</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">آزمون استاندارد</span>
+      </div>
+    </section>
+
+    <!-- Student Profile Setup (Avatar, Name, Daily Goal) -->
+    <section aria-label="ساخت پروفایل دانش‌آموز" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">پروفایل من</h2>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary bg-emerald-tint px-gutter-sm py-gutter-xs rounded-full">شخصی‌سازی</span>
+      </div>
+
+      <!-- Avatar Picker -->
+      <div class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">انتخاب آواتار</span>
+        <div class="grid grid-cols-4 gap-gutter-sm" role="radiogroup" aria-label="انتخاب آواتار دانش‌آموز">
+          <button type="button" onclick="selectAvatar(0, &#39;../../images/student_avatar.jpg&#39;)" id="avatar-btn-0" aria-pressed="true" class="relative rounded-full p-gutter-xs border-2 border-light-primary bg-light-surface-container-lowest shadow-sm transition-all duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBikwvaJmLKLgZREuAwx9ixt8-WQN-qZnxd5zDNgUVyMQTTQQhnX3rSDWcnChfc8F6kl6Wd0WP6fEP96IGVTyj741kHrojXVo5SXTR7-ryY-xCySOkFiK6duzLBxWF_1IoREp-lrjFc-24aHz_0QOdjV60E0bEXWJPkUxv565u4aK1hNRD6Ugj4j_b5rHHhDhnZ1J3ljHEZYQGyNuOut5wiw-aoraJM1E2fN1RnSyZMnCXS3gT1jTk" alt="آواتار اول" class="w-full aspect-square rounded-full object-cover" data-stitch-original-src="9bfdf490df988eaf===../../images/student_avatar.jpg">
+            <span id="avatar-check-0" class="absolute -bottom-1 -left-1 w-5 h-5 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-label-md" aria-hidden="true">check</span>
+            </span>
+          </button>
+
+          <button type="button" onclick="selectAvatar(1, &#39;../../images/avatar_student_1.jpg&#39;)" id="avatar-btn-1" aria-pressed="false" class="relative rounded-full p-gutter-xs border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary transition-all duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAFgeRoOjN1-D29fii2zd8xc_MmaY6JXdplf4U9BU3Aje_ES9cLDAbRzuFQ4m18YsrbURO1vqhdMd_hGoDDoGvpDMrw-W6rUzzv2JYlbmoiInrRbtwiTmDPNgg_Dlifq_KdMbpCly9capassD2DjSSsRjYVdIrvY42UmNnWD1HnGPsM46vuKC16XI29gf5sQ9HG7_bAAkWMVGrz9ZhDfZzbpYW-vkHf8Tht1VIlzyUMmLIi1Tw7rdbVxgo" alt="آواتار دوم" class="w-full aspect-square rounded-full object-cover" data-stitch-original-src="b0067e281b7c344f===../../images/avatar_student_1.jpg">
+            <span id="avatar-check-1" class="hidden absolute -bottom-1 -left-1 w-5 h-5 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-label-md" aria-hidden="true">check</span>
+            </span>
+          </button>
+
+          <button type="button" onclick="selectAvatar(2, &#39;../../images/avatar_student_2.jpg&#39;)" id="avatar-btn-2" aria-pressed="false" class="relative rounded-full p-gutter-xs border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary transition-all duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBFEqmdgJ97L3Zc_cuHV4CS2NH1EhcPMbqCG3kjzrq5RPeyDgU85rpQPGIP9n8qHvuz1kMAoPpP_7j_y0K3GX37SkYKmL06Et_M39Rucg7aZiuM3BQkXNMXjpNEHPVQQShV8ZHr7TSRSalqgKZvomJoE4llBSNbER5MSPi6MVDJ0bI96EWn3XUx9FWaGnUE5vBIuuo-dGfYHgXi3ITnlOvIvWjJIbIWmhi9tRO25l3LNu3RE58NEZARbc" alt="آواتار سوم" class="w-full aspect-square rounded-full object-cover" data-stitch-original-src="93f33c91d4f42055===../../images/avatar_student_2.jpg">
+            <span id="avatar-check-2" class="hidden absolute -bottom-1 -left-1 w-5 h-5 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-label-md" aria-hidden="true">check</span>
+            </span>
+          </button>
+
+          <button type="button" onclick="selectAvatar(3, &#39;../../images/avatar_student_3.jpg&#39;)" id="avatar-btn-3" aria-pressed="false" class="relative rounded-full p-gutter-xs border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary transition-all duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAkNDKkCEhUgH-_eVWtjLrIK9ze30nXlbNTt-8VlS_Ss8dqLKbQgaGZLxqrDej5CLugJ2hpCDTCA8N8ZWP-anJaIsXokfiH7SyC9NsqmGp60yNEI66zh45NVbmAbGTXepW_7dTIWT1YWGsIKjCIgOqKGHxP3DwgpCGyKp0xzhDGOymWO25eDGfvYhJXm_PLt3gdE2JlYl4peYSOD7X0tyHZdgxegsNJE7RNvwjWNCZ3Jcvo0KaIILzqFw" alt="آواتار چهارم" class="w-full aspect-square rounded-full object-cover" data-stitch-original-src="a55cbae47f0bb1d8===../../images/avatar_student_3.jpg">
+            <span id="avatar-check-3" class="hidden absolute -bottom-1 -left-1 w-5 h-5 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-label-md" aria-hidden="true">check</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Student Name Input -->
+      <div class="flex flex-col gap-gutter-xs">
+        <label for="student-name-input" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">نام و نام خانوادگی</label>
+        <input id="student-name-input" type="text" placeholder="مثلاً: سارا محمدی" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus:ring-2 focus:ring-light-primary focus:border-light-primary transition-colors duration-state-change">
+      </div>
+
+      <!-- Daily Study Goal Slider -->
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <label for="daily-goal-range" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">هدف مطالعه روزانه</label>
+          <span id="daily-goal-badge" data-design-text-token="label-md" class="font-label text-label-md text-light-primary bg-emerald-tint px-gutter-md py-gutter-xs rounded-full tabular-nums">۲۰ دقیقه در روز</span>
+        </div>
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <input id="daily-goal-range" type="range" min="5" max="60" step="5" value="20" oninput="updateGoal(this.value)" class="w-full h-2 rounded-full appearance-none cursor-pointer bg-light-surface-container-high accent-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary">
+          <div class="flex items-center justify-between text-light-on-surface-variant font-label text-label-sm tabular-nums">
+            <span data-design-text-token="label-sm">۵ دقیقه</span>
+            <span data-design-text-token="label-sm">۳۰ دقیقه</span>
+            <span data-design-text-token="label-sm">۶۰ دقیقه</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grade Selection (Multi-grade Architecture) -->
+    <section aria-label="انتخاب پایه تحصیلی" class="w-full flex flex-col gap-gutter-sm">
+      <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">انتخاب پایه تحصیلی</h2>
+
+      <button type="button" onclick="selectGrade(8)" id="grade-card-8" class="w-full text-right p-gutter-lg rounded-lg bg-light-surface-container-lowest border-2 border-light-primary shadow-sm flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">پایه هشتم</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary bg-emerald-tint px-gutter-sm py-gutter-xs rounded-full">نسخه فعال</span>
+          </div>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">محتوای کامل کتاب فارسی هشتم همراه با آزمون و کتابخانه</span>
+        </div>
+        <span class="material-symbols-outlined text-headline-md text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+      </button>
+
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <button type="button" onclick="selectGrade(7)" class="text-right p-gutter-md rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs hover:border-light-primary transition-colors duration-state-change">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">پایه هفتم</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary bg-antique-gold-soft px-gutter-sm py-gutter-xs rounded-full">به‌زودی</span>
+          </div>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">توسعه آینده</span>
+        </button>
+
+        <button type="button" onclick="selectGrade(9)" class="text-right p-gutter-md rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs hover:border-light-primary transition-colors duration-state-change">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">پایه نهم</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary bg-antique-gold-soft px-gutter-sm py-gutter-xs rounded-full">به‌زودی</span>
+          </div>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">توسعه آینده</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Primary Entry Action -->
+    <footer class="w-full flex flex-col gap-gutter-sm pb-gutter-md">
+      <a href="../home/Home.html" onclick="saveProfile()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-lg rounded-lg bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container shadow-sm">
+        <span data-design-text-token="label-lg">ورود به شیرین‌سخن</span>
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+      </a>
+      <p id="splash-note" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant text-center">
+        پلتفرم تخصصی آموزش تعاملی زبان و ادبیات فارسی دوره متوسطه اول
+      </p>
+    </footer>
+
+  </main>
+
+  <script data-stitch-original-script="9bfdf490df988eaf===../../images/student_avatar.jpg">
+    let selectedAvatar = 'https://lh3.googleusercontent.com/aida/ALJJyrBikwvaJmLKLgZREuAwx9ixt8-WQN-qZnxd5zDNgUVyMQTTQQhnX3rSDWcnChfc8F6kl6Wd0WP6fEP96IGVTyj741kHrojXVo5SXTR7-ryY-xCySOkFiK6duzLBxWF_1IoREp-lrjFc-24aHz_0QOdjV60E0bEXWJPkUxv565u4aK1hNRD6Ugj4j_b5rHHhDhnZ1J3ljHEZYQGyNuOut5wiw-aoraJM1E2fN1RnSyZMnCXS3gT1jTk';
+    let selectedGoal = 20;
+    let selectedGrade = 8;
+
+    function selectAvatar(index, src) {
+      selectedAvatar = src;
+      for (let i = 0; i < 4; i++) {
+        const btn = document.getElementById('avatar-btn-' + i);
+        const check = document.getElementById('avatar-check-' + i);
+        if (i === index) {
+          btn.classList.remove('border', 'border-light-outline-variant');
+          btn.classList.add('border-2', 'border-light-primary', 'shadow-sm');
+          btn.setAttribute('aria-pressed', 'true');
+          check.classList.remove('hidden');
+        } else {
+          btn.classList.remove('border-2', 'border-light-primary', 'shadow-sm');
+          btn.classList.add('border', 'border-light-outline-variant');
+          btn.setAttribute('aria-pressed', 'false');
+          check.classList.add('hidden');
+        }
+      }
+    }
+
+    function toPersianDigits(num) {
+      return String(num).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+    }
+
+    function updateGoal(minutes) {
+      selectedGoal = Number(minutes);
+      const badge = document.getElementById('daily-goal-badge');
+      if (badge) {
+        badge.textContent = toPersianDigits(minutes) + ' دقیقه در روز';
+      }
+    }
+
+    function selectGrade(grade) {
+      selectedGrade = grade;
+      const note = document.getElementById('splash-note');
+      if (grade === 8) {
+        note.textContent = 'پایه هشتم انتخاب شد — آماده ورود به محیط یادگیری.';
+      } else {
+        note.textContent = 'محتوای پایه ' + (grade === 7 ? 'هفتم' : 'نهم') + ' در نسخه بعدی افزوده می‌شود؛ فعلاً با پایه هشتم شروع کنید.';
+      }
+    }
+
+    function saveProfile() {
+      const nameInput = document.getElementById('student-name-input');
+      const name = (nameInput && nameInput.value.trim()) || 'سارا محمدی';
+      try {
+        localStorage.setItem('shirin_student_name', name);
+        localStorage.setItem('shirin_student_avatar', selectedAvatar);
+        localStorage.setItem('shirin_daily_goal', String(selectedGoal));
+        localStorage.setItem('shirin_grade', String(selectedGrade));
+      } catch (e) {}
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,420 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>شیرین‌سخن — کتابخانه ادبی</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d1218a570aafef23===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'antique-gold': '#C59B27',
+        'antique-gold-soft': '#FFEFD2',
+        'emerald-tint': '#E8F4EB',
+        'light-primary': '#00543A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F6E4F',
+        'light-on-primary-container': '#99EDC6',
+        'light-secondary': '#775A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDF98',
+        'light-on-secondary-container': '#251A00',
+        'light-tertiary': '#79332F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDAD6',
+        'light-on-tertiary-container': '#3D0607',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1E1B16',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#DFD9D0',
+        'light-surface-bright': '#FFFDF9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3EA',
+        'light-surface-container': '#F4EDE4',
+        'light-surface-container-high': '#EEE7DE',
+        'light-surface-container-highest': '#E8E2D9',
+        'light-on-surface': '#1E1B16',
+        'light-surface-variant': '#DAE5DD',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7A73',
+        'light-outline-variant': '#BEC9C1',
+        'light-inverse-surface': '#33302A',
+        'light-inverse-on-surface': '#F6F0E7',
+        'light-inverse-primary': '#84D7B1',
+        'dark-primary': '#84D7B1',
+        'dark-on-primary': '#003826',
+        'dark-primary-container': '#0F6E4F',
+        'dark-on-primary-container': '#99EDC6',
+        'dark-secondary': '#EEC14B',
+        'dark-on-secondary': '#3E2E00',
+        'dark-secondary-container': '#5A4300',
+        'dark-on-secondary-container': '#FFDF98',
+        'dark-tertiary': '#FFB3AD',
+        'dark-on-tertiary': '#591B19',
+        'dark-tertiary-container': '#76312D',
+        'dark-on-tertiary-container': '#FFDAD6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130E',
+        'dark-on-background': '#E8E2D9',
+        'dark-surface': '#15130E',
+        'dark-surface-dim': '#15130E',
+        'dark-surface-bright': '#3C3933',
+        'dark-surface-container-lowest': '#100E09',
+        'dark-surface-container-low': '#1E1B16',
+        'dark-surface-container': '#221F1A',
+        'dark-surface-container-high': '#2C2A24',
+        'dark-surface-container-highest': '#37342F',
+        'dark-on-surface': '#E8E2D9',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BEC9C1',
+        'dark-outline': '#88938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E8E2D9',
+        'dark-inverse-on-surface': '#33302A',
+        'dark-inverse-primary': '#0A6C4D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-emerald-tint selection:text-light-primary">
+
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Desktop Sidebar Navigation -->
+    <aside class="hidden lg:flex lg:flex-col lg:w-64 lg:shrink-0 lg:min-h-screen bg-light-surface-container-low border-l border-light-outline-variant p-gutter-xl justify-between sticky top-0">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-10 h-10 rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low shrink-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbTuLAPJ-QuwFsqUOclxvhGtKQ1UPUz3gU2_LwWBsb-wd7Sdl41ePS73oWNxzUNq2bNCR7D-ooT5xUiwcrvy6r5P5OdPgwlD19Pp7ldn7f4r8xSR4Z97Yxauh0aemX3TCLwV4FE-YZvj970G7bWx8M-OQxHeRoSZSsGs9YgEFzqR8RVh3Ctj-jOY9ehV9GARft6gborcnnus8k6usVra7wLESq5fx2Z8YJP1R2E9K2zg6gDbawHIGlBn-u" alt="لوگوی شیرین‌سخن" class="w-full h-full object-cover" data-stitch-original-src="30555f393b8c4c0f===../../images/shirin_sokhan_logo.jpg">
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface leading-tight">شیرین‌سخن</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">ادبیات فارسی متوسطه اول</span>
+          </div>
+        </div>
+
+        <nav aria-label="منوی اصلی" class="flex flex-col gap-gutter-xs">
+          <a href="../home/Home.html" class="flex items-center gap-gutter-md px-gutter-lg py-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+            <span data-design-text-token="label-lg">خانه</span>
+          </a>
+          <a href="../lesson/Lesson.html" class="flex items-center gap-gutter-md px-gutter-lg py-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="label-lg">درسنامه و آموزش</span>
+          </a>
+          <a href="../quiz/Quiz.html" class="flex items-center gap-gutter-md px-gutter-lg py-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">quiz</span>
+            <span data-design-text-token="label-lg">آزمون‌ساز</span>
+          </a>
+          <a href="Library.html" class="flex items-center gap-gutter-md px-gutter-lg py-gutter-md rounded-md bg-emerald-tint text-light-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_library</span>
+            <span data-design-text-token="label-lg">کتابخانه ادبی</span>
+          </a>
+          <a href="../profile/Profile.html" class="flex items-center gap-gutter-md px-gutter-lg py-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+            <span data-design-text-token="label-lg">پروفایل دانش‌آموز</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">گنجینه ادب فارسی</span>
+        <p data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">آشنایی با شاعران، حکایت‌ها و امثال فارسی.</p>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="flex-1 flex flex-col min-w-0 pb-24 lg:pb-gutter-xl">
+
+      <!-- Top Header -->
+      <header class="bg-light-surface border-b border-light-outline-variant px-page-margin md:px-gutter-xl py-gutter-md sticky top-0 z-20">
+        <div class="max-w-5xl mx-auto flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm lg:hidden">
+            <div class="w-9 h-9 rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low shrink-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbTuLAPJ-QuwFsqUOclxvhGtKQ1UPUz3gU2_LwWBsb-wd7Sdl41ePS73oWNxzUNq2bNCR7D-ooT5xUiwcrvy6r5P5OdPgwlD19Pp7ldn7f4r8xSR4Z97Yxauh0aemX3TCLwV4FE-YZvj970G7bWx8M-OQxHeRoSZSsGs9YgEFzqR8RVh3Ctj-jOY9ehV9GARft6gborcnnus8k6usVra7wLESq5fx2Z8YJP1R2E9K2zg6gDbawHIGlBn-u" alt="لوگوی شیرین‌سخن" class="w-full h-full object-cover" data-stitch-original-src="30555f393b8c4c0f===../../images/shirin_sokhan_logo.jpg">
+            </div>
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">شیرین‌سخن</span>
+          </div>
+
+          <div class="hidden lg:flex items-center gap-gutter-sm">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">کتابخانه ادبی شیرین‌سخن</span>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-antique-gold-soft text-light-on-secondary-container font-label text-label-md tabular-nums">
+              <span class="material-symbols-outlined text-label-lg text-light-secondary" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">workspace_premium</span>
+              <span data-design-text-token="label-md">۱۲۵۰ XP</span>
+            </span>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBikwvaJmLKLgZREuAwx9ixt8-WQN-qZnxd5zDNgUVyMQTTQQhnX3rSDWcnChfc8F6kl6Wd0WP6fEP96IGVTyj741kHrojXVo5SXTR7-ryY-xCySOkFiK6duzLBxWF_1IoREp-lrjFc-24aHz_0QOdjV60E0bEXWJPkUxv565u4aK1hNRD6Ugj4j_b5rHHhDhnZ1J3ljHEZYQGyNuOut5wiw-aoraJM1E2fN1RnSyZMnCXS3gT1jTk" alt="تصویر پروفایل پارسا" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="9bfdf490df988eaf===../../images/student_avatar.jpg">
+          </div>
+        </div>
+      </header>
+
+      <main class="max-w-5xl w-full mx-auto px-page-margin md:px-gutter-xl pt-gutter-xl flex flex-col gap-gutter-xl">
+
+        <!-- Editorial Banner -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden shadow-sm grid grid-cols-1 md:grid-cols-12 items-center">
+          <div class="md:col-span-5">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBlL8-Bfe-WfJNTFa1O0PFGJynarAzLlh5UQvTUKhZBhDXFbyygtu3M_X6oaIfqsnUON2eFf9wxorzsMGGnLeA7nZz_rsWnqK_8jywqxBhhqXuSK_5VX5TwU7qtoA8VVIibNhAv42rgJhKF05NyrhIrpMdqQ4_xHJpCMeIzwZQjceYgjNA8-td3vHddJexpQSJaXezJJugE5WVva9tZfxl7tzSyWRhN8Us-QgldKALCXcTS1xIST6UaS3p7BA" alt="نسخه‌های خطی و قلم نی کتابخانه ادبی" class="w-full h-44 md:h-52 object-cover" data-stitch-original-src="e9043caeb48cc55a===../../images/library_manuscript.jpg">
+          </div>
+          <div class="md:col-span-7 p-gutter-xl flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">گنجینه ادب و فرهنگ ایران</span>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">کتابخانه ادبی</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              سفری خواندنی به دنیای شاعران، نویسندگان، حکایت‌های آموزنده، ضرب‌المثل‌ها و تاریخ ادبیات فارسی.
+            </p>
+          </div>
+        </section>
+
+        <!-- Illustrated Cubic Topic Buttons -->
+        <section aria-label="بخش‌های موضوعی کتابخانه" class="flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">موضوعات کلیدی ادبیات</h2>
+          <div class="grid grid-cols-2 md:grid-cols-3 gap-gutter-md items-stretch">
+            <button type="button" onclick="renderLibrary(&#39;poetry_forms&#39;, this)" class="cubic-topic-btn group bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden shadow-sm flex flex-col text-right transition-colors duration-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <div class="w-full aspect-square overflow-hidden bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUk-WsF2r0ym87d2r44TZYklsjdQNSUU8bW9dpfxdj0UQ-ppC9VAvYIWYUsAwnNesN9SWDmPTpWX1mYMA3oG8Pamh9JFY1pSIeWWT12n9dzUMejuRqD3-Nv3-B-YQGfCTPDdAsPgx5dBx1pCRwM5-c-W81EkafvmoSid8n6baZjzS5jRh5AHtLIW28lA7F6Zi2n7CIxuKJbAC0DKPIAaWZAgQAU0yeIz1ZGHh6X0Tg0cdtLhgvIo3SlcA" alt="انواع قالب‌های شعری" class="w-full h-full object-cover" data-stitch-original-src="f3dcbd29fdab9b57===../../images/lib_poetry_forms.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">انواع قالب‌های شعری</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">غزل، قصیده، مثنوی و رباعی</span>
+              </div>
+            </button>
+
+            <button type="button" onclick="renderLibrary(&#39;history&#39;, this)" class="cubic-topic-btn group bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden shadow-sm flex flex-col text-right transition-colors duration-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <div class="w-full aspect-square overflow-hidden bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCIGEv-5fLM8p82zMN8ArG5M0Y57JE73_LqpQ-GUffajM8JlyPxFEzJ7b6DwljhS4TxWIbr1pfLB1q0Qw1OPlFtR5mCB2-1Sc36cBekVzol5zNDsKczXw835RhWw-6P-GZs8AvVcqT1RJ1V1ExRCG6gP4IR5lonMbfhIQkSTP1s0xiAPgz5p6lH09XmF2xyoBTNQnCG_DaiFyVX75ktfDDinUKjfaiRbMXluSxOlC2wRBtTD-M" alt="تاریخ ادبیات و مشاهیر" class="w-full h-full object-cover" data-stitch-original-src="f8d1a8c07954cd35===../../images/lib_history.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">تاریخ ادبیات و مشاهیر</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">سبک‌ها، شاعران و نویسندگان</span>
+              </div>
+            </button>
+
+            <button type="button" onclick="renderLibrary(&#39;grammar_roles&#39;, this)" class="cubic-topic-btn group bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden shadow-sm flex flex-col text-right transition-colors duration-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <div class="w-full aspect-square overflow-hidden bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBhWMPXkPlE5WmAP8cAp5HVOM53f4FuV44KkLs8MciD0GtQim04Cn9Y-36j0lJcmpe16rfzniisW-N8tz7t28zjgqYJA6RB1HViLFAq1hn4muKPHQyoMyjPQloRy58ZGzw3irehpZ6jDdRex_TmcZLjMIPRNu_cImvDfVqHXRC2ZeiCtVc0ILyT2V_eY1ETdr8iryn4Uce6WxDlwqKgDBPIdyx7WFzDQAI_r57oMqoNPxwY-jb1YDSQqBw" alt="نقش‌های دستوری" class="w-full h-full object-cover" data-stitch-original-src="430afc53ee712a72===../../images/lib_grammar_roles.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">نقش‌های دستوری</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">نهاد، مفعول، متمم و مسند</span>
+              </div>
+            </button>
+
+            <button type="button" onclick="renderLibrary(&#39;devices&#39;, this)" class="cubic-topic-btn group bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden shadow-sm flex flex-col text-right transition-colors duration-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <div class="w-full aspect-square overflow-hidden bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD8O_JE09RdTW-78BEbk7W6FAb0EewzHsyxO_IQiipAQZLDN93zIwaxofB-biUTeLG3WaMww-ZMvcu7tO-Yu7Ytc22tkUKaVOljJShcUyEkA1pXCiCuwll6VxD4TKSVruVgRTVAV-yYah58HpjfG83I51GRT0rkuFnb8Dcpocm6ppci2xF1kAXM0xbLwcI8rjluXUk9NszfetArv-tIE_CqcStF9I3yo036BmK6EMWcxkLPiMJh-lJAjOSJMtM" alt="آرایه‌های ادبی" class="w-full h-full object-cover" data-stitch-original-src="dbae6e7eebfa786f===../../images/lib_literary_devices.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">آرایه‌های ادبی</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">تشبیه، استعاره، کنایه و تلمیح</span>
+              </div>
+            </button>
+
+            <button type="button" onclick="renderLibrary(&#39;works&#39;, this)" class="cubic-topic-btn group bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden shadow-sm flex flex-col text-right transition-colors duration-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <div class="w-full aspect-square overflow-hidden bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCM2DniDsdMU6tnIyDln1euEtrmmmJ5swyuH1d36OvJvq15owsxEd4ARg0xdgcfPZfCpWoJVEoo7KFmtKxOQV_by4OhoPBFOCHo7JFAYPK4l9prkQI1Nhjvmgjyhd_iFE9z9lXyHTq4FIE8ZDTVyGECSTVHMxLg4HvDrIj9a7HDSBBuv3R94U2cwUvWCzTgTDIb21XCFzKDhcIPBq23eBakJSpDNun5mdPXk-Jw2us3yAXo" alt="آثار ماندگار ادبی" class="w-full h-full object-cover" data-stitch-original-src="ea2781c275b61578===../../images/lib_works.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">آثار ماندگار ادبی</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">شاهنامه، گلستان و مثنوی</span>
+              </div>
+            </button>
+
+            <button type="button" onclick="renderLibrary(&#39;stories_proverbs&#39;, this)" class="cubic-topic-btn group bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden shadow-sm flex flex-col text-right transition-colors duration-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <div class="w-full aspect-square overflow-hidden bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCNiYnk8nYG1007fiLEPOG2NwX2m56kLVImBXVlmdo_xfJm-dIhBemP2qOCZzIScDbgGD0lqwypizNOIAhwA3-VOPbT-JmotHGKbWoEOnK7V36rRDg0YK2GjRaD4gAaTtIblctetQESBSM8bvGaY7UMV4nDmH0So7ve7gkH4BJMmShEYXNxu28ANfhmQoXY2etpfV-sVnLODuIh1m__zlpIwznc7b2HPg5m_71IvggfE9alu5yGoN2fscunfH-0" alt="حکایت‌ها و ضرب‌المثل‌ها" class="w-full h-full object-cover" data-stitch-original-src="9d80f95669bba78e===../../images/lib_stories_proverbs.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">حکایت‌ها و امثال</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">حکایت‌های گلستان و ضرب‌المثل‌ها</span>
+              </div>
+            </button>
+          </div>
+        </section>
+
+        <!-- Library Cards Grid -->
+        <section id="library-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch"></section>
+
+      </main>
+    </div>
+
+    <!-- Mobile Bottom Navigation Bar -->
+    <nav aria-label="ناوبری پایین موبایل" class="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-gutter-xs">
+      <div class="grid grid-cols-6 items-center max-w-md mx-auto">
+        <a href="../home/Home.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">خانه</span>
+        </a>
+        <a href="../lesson/Lesson.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu_book</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">درس‌ها</span>
+        </a>
+        <a href="../glossary/Glossary.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">dictionary</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">واژه‌نامه</span>
+        </a>
+        <a href="../quiz/Quiz.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">quiz</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">آزمون</span>
+        </a>
+        <a href="Library.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_library</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">کتابخانه</span>
+        </a>
+        <a href="../profile/Profile.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">پروفایل</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    const LIBRARY_ITEMS = {
+      poets: [
+        { title: 'سعدی شیرازی', tag: 'قرن هفتم • گلستان و بوستان', body: 'استاد سخن، شاعر و نویسنده نامدار شیراز که آثارش سرشار از حکمت، اخلاق و نثر مسجع و شیواست.' },
+        { title: 'حکیم ابوالقاسم فردوسی', tag: 'قرن چهارم • شاهنامه', body: 'حماسه‌سرای بزرگ ایران که با سرودن شاهنامه در سی سال، زبان فارسی و هویت ملی ایرانیان را زنده نگه داشت.' },
+        { title: 'پروین اعتصامی', tag: 'معاصر • دیوان اشعار', body: 'بانوی شاعر معاصر و استاد مناظره در شعر فارسی که پیام‌های اجتماعی و اخلاقی را در قالب تمثیل بیان کرد.' },
+        { title: 'عبید زاکانی', tag: 'قرن هشتم • موش و گربه', body: 'نویسنده و طنزپرداز برجسته که با زبانی ظریف و نکته‌سنج به نقد ناهنجاری‌های اجتماعی پرداخت.' }
+      ],
+      stories: [
+        { title: 'ادب از که آموختی؟', tag: 'گلستان سعدی', body: 'لقمان را گفتند ادب از که آموختی؟ گفت از بی‌ادبان؛ هر چه از ایشان در نظرم ناپسند آمد، از فعل آن پرهیز کردم.' },
+        { title: 'پاداش نیکی', tag: 'حکایت آموزشی', body: 'بازرگانی در سفر به کاروانی درمانده یاری رساند و سال‌ها بعد در تنگدستی، همان یاری‌رسانی راهگشای زندگی او شد.' }
+      ],
+      proverbs: [
+        { title: 'کار نیکو کردن از پر کردن است', tag: 'پشتکار و تمرین', body: 'کنایه از اینکه مهارت و استادی در هر کاری تنها با تمرین مداوم و تکرار به دست می‌آید.' },
+        { title: 'قطره قطره جمع گردد وانگهی دریا شود', tag: 'صبر و پیوستگی', body: 'تلاش‌های کوچک اما پیوسته در گذر زمان نتیجه‌ای بزرگ و ماندگار می‌آفرینند.' }
+      ],
+      history: [
+        { title: 'دوره سامانی و غزنوی (سبک خراسانی) — فردوسی و رودکی', tag: 'قرن ۴ و ۵ هجری', body: 'آغاز شکوفایی شعر و نثر فارسی دری با شاهنامه فردوسی، اشعار رودکی و آثار ناصرخسرو.' },
+        { title: 'دوره سلجوقی و خوارزمشاهی (سبک عراقی) — سعدی و حافظ', tag: 'قرن ۶ تا ۹ هجری', body: 'اوج غزل عرفانی و نثر حکمی در آثار سعدی شیرازی، حافظ، مولوی و نظامی گنجوی.' },
+        { title: 'دوره صفویه (سبک هندی) — صائب تبریزی', tag: 'قرن ۱۰ و ۱۱ هجری', body: 'توجه به مضمون‌سازی‌های باریک، خیال‌پردازی و ضرب‌المثل در شعر صائب تبریزی و کلیم کاشانی.' },
+        { title: 'دوره مشروطه و معاصر — پروین اعتصامی و نیما', tag: 'قرن ۱۳ و ۱۴ خورشیدی', body: 'ورود مفاهیم اجتماعی، آزادی‌خواهی و شعر نو نیمایی با چهره‌هایی چون بهار، نیما یوشیج و پروین اعتصامی.' }
+      ],
+      works: [
+        { title: 'شاهنامه فردوسی', tag: 'حماسه ملی • ۶۰ هزار بیت', body: 'بزرگ‌ترین اثر حماسی زبان فارسی که داستان‌های اسطوره‌ای و پهلوانی ایران باستان را با زبانی استوار روایت می‌کند.' },
+        { title: 'گلستان و بوستان سعدی', tag: 'نثر مسجع و نظم اخلاقی', body: 'دو شاهکار جاودان سعدی در اخلاق، تربیت، آیین دوستی و حکمت عملی که سرشار از حکایت‌های کوتاه و دلنشین است.' },
+        { title: 'مثنوی معنوی مولانا', tag: 'ادبیات عرفانی • ۶ دفتر', body: 'مجموعه‌ای از تمثیل‌ها و داستان‌های عارفانه برای بیان مفاهیم عمیق انسانی و معنوی به زبان ساده.' },
+        { title: 'دیوان پروین اعتصامی', tag: 'شعر معاصر • مناظره و تمثیل', body: 'مجموعه اشعار و قطعاتی با محوریت عدالت، مهرورزی و گفت‌وگوی شاعرانه میان پدیده‌ها و انسان‌ها.' }
+      ],
+      stories_proverbs: [
+        { title: 'ادب از که آموختی؟', tag: 'حکایت • گلستان سعدی', body: 'لقمان را گفتند ادب از که آموختی؟ گفت از بی‌ادبان؛ هر چه از ایشان در نظرم ناپسند آمد، از فعل آن پرهیز کردم.' },
+        { title: 'پاداش نیکی', tag: 'حکایت آموزشی', body: 'بازرگانی در سفر به کاروانی درمانده یاری رساند و سال‌ها بعد در تنگدستی، همان یاری‌رسانی راهگشای زندگی او شد.' },
+        { title: 'کار نیکو کردن از پر کردن است', tag: 'ضرب‌المثل • پشتکار', body: 'کنایه از اینکه مهارت و استادی در هر کاری تنها با تمرین مداوم و تکرار به دست می‌آید.' },
+        { title: 'قطره قطره جمع گردد وانگهی دریا شود', tag: 'ضرب‌المثل • پیوستگی', body: 'تلاش‌های کوچک اما پیوسته در گذر زمان نتیجه‌ای بزرگ و ماندگار می‌آفرینند.' }
+      ],
+      poetry_forms: [
+        { title: 'غزل', tag: 'عاشقانه و عرفانی • ۵ تا ۱۵ بیت', body: 'قالبی با قافیه یکسان در مصراع‌های زوج و مطلع که برای بیان احساسات لطیف و مفاهیم عرفانی به کار می‌رود.' },
+        { title: 'مثنوی', tag: 'داستانی و حماسی • قافیه مستقل در هر بیت', body: 'هر بیت قافیه جداگانه دارد و برای سرودن داستان‌های بلند مانند شاهنامه و مثنوی معنوی مناسب است.' },
+        { title: 'قصیده و قطعه', tag: 'وصفی و تعلیمی', body: 'قصیده شعری بلند با مطلع مقفّی برای وصف طبیعت یا ستایش، و قطعه قالبی بدون قافیه در مصراع اول برای پند و اندرز است.' },
+        { title: 'رباعی و دو‌بیتی', tag: 'چهارمصراعی', body: 'شعری کوتاه در دو بیت که مصراع‌های اول، دوم و چهارم هم‌قافیه‌اند و پیام آن در مصراع چهارم کامل می‌شود.' }
+      ],
+      grammar_roles: [
+        { title: 'نهاد و گزاره', tag: 'ارکان اصلی جمله', body: 'نهاد کسی یا چیزی است که درباره آن سخن می‌گوییم و گزاره خبری است که درباره نهاد می‌دهیم.' },
+        { title: 'مفعول و متمم', tag: 'وابسته‌های فعل', body: 'مفعول پذیرنده مستقیم فعل است (معمولاً با «را») و متمم اسم یا ضمیری است که پس از حرف اضافه می‌آید.' },
+        { title: 'مسند', tag: 'جملات اسنادی', body: 'صفت یا اسمی که به واسطه فعل‌های ربطی (است، شد، گشت، گردید) به نهاد نسبت داده می‌شود.' },
+        { title: 'مضاف‌الیه و صفت', tag: 'وابسته‌های اسم', body: 'مضاف‌الیه مالکیت یا نسبت را نشان می‌دهد و صفت ویژگیِ اسم را بیان می‌کند.' }
+      ],
+      devices: [
+        { title: 'تشبیه و استعاره', tag: 'آرایه‌های بیانی', body: 'تشبیه مانند کردن دو چیز به هم با صفت مشترک است؛ استعاره تشبیهی است که یکی از دو طرف آن حذف شده باشد.' },
+        { title: 'تشخیص و کنایه', tag: 'جان‌بخشی و بیان غیرمستقیم', body: 'در تشخیص به پدیده‌های بی‌جان ویژگی انسانی می‌دهیم و در کنایه معنای دورِ سخن مقصود است.' },
+        { title: 'تضاد و مراعات نظیر', tag: 'آرایه‌های معنوی', body: 'تضاد کنار هم آوردن دو واژه متقابل است و مراعات نظیر گردآوری واژگان هم‌خانواده معنایی است.' },
+        { title: 'واج‌آرایی و جناس', tag: 'موسیقی کلام', body: 'تکرار یک واج برای آفرینش موسیقی، واج‌آرایی و هم‌شکلی دو واژه با معنای متفاوت، جناس نام دارد.' }
+      ]
+    };
+
+    function renderLibrary(cat, btnEl) {
+      document.querySelectorAll('.cubic-topic-btn').forEach(b => {
+        const active = b === btnEl;
+        b.classList.toggle('border-light-primary', active);
+        b.classList.toggle('ring-2', active);
+        b.classList.toggle('ring-light-primary', active);
+        b.classList.toggle('border-light-outline-variant', !active);
+      });
+      const grid = document.getElementById('library-grid');
+      grid.innerHTML = LIBRARY_ITEMS[cat].map(item => `
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl shadow-sm flex flex-col gap-gutter-sm h-full">
+          <span class="font-label text-label-md text-light-secondary bg-antique-gold-soft px-gutter-md py-gutter-xs rounded-full self-start">${item.tag}</span>
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">${item.title}</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">${item.body}</p>
+        </article>
+      `).join('');
+    }
+
+    renderLibrary('poetry_forms', document.querySelector('.cubic-topic-btn'));
+  </script>
+
+
+</body></html>
